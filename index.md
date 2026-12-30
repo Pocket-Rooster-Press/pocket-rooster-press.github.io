@@ -23,4 +23,4 @@ Browse our books on Amazon by searching **"Pocket Rooster Press"**.
 
 ## Contact
 
-For questions or feedback, email **marts9182@gmail.com**.
+For questions or feedback, email **hello@pocketroosterpress.com**.
