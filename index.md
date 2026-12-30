@@ -9,6 +9,10 @@ Independent book imprint publishing thoughtful puzzle and activity books on Amaz
 
 *Sharper Mind, Quieter Moments.*
 
+## Free puzzles
+
+[Free large print puzzles every month](/free-puzzles/), ready to print and share.
+
 ## Catalog
 
 Browse our books on Amazon by searching **"Pocket Rooster Press"**.
